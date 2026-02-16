@@ -1,0 +1,5 @@
+# VPN Troubleshooting Guide
+1. Check your internet connection.
+2. Ensure you are using the correct certificate.
+3. Restart the Cisco AnyConnect client.
+4. If the issue persists, contact IT support at support@company.com.
